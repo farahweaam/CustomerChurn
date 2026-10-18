@@ -1,0 +1,8 @@
+{
+  "f1_score-2_X_trainf": "f1_score(y_true=y_train, y_pred=y_pred_tr_dt)",
+  "f1_score-3_X_testf": "f1_score(y_true=y_test, y_pred=y_pred_dt)",
+  "f1_score-4_X_trainf": "f1_score(y_true=y_train, y_pred=y_pred_tr_dt)",
+  "f1_score-5_X_testf": "f1_score(y_true=y_test, y_pred=y_pred_dt)",
+  "f1_score-6_X_trainf": "f1_score(y_true=y_train, y_pred=y_pred_tr_dt)",
+  "f1_score_X_testf": "f1_score(y_true=y_test, y_pred=y_pred_dt)"
+}

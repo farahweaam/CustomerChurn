@@ -1,0 +1,44 @@
+artifact_path: file:d:/Machine Learning/CustomerChurn/mlruns/0/models/m-767a6879b62a41189bd71b6e04ab6432/artifacts
+flavors:
+  python_function:
+    data: model.ubj
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.xgboost
+    python_version: 3.13.3
+  xgboost:
+    code: null
+    data: model.ubj
+    model_class: xgboost.sklearn.XGBClassifier
+    model_format: ubj
+    xgb_version: 3.0.1
+is_signature_from_type_hint: false
+mlflow_version: 3.13.0
+model_id: m-767a6879b62a41189bd71b6e04ab6432
+model_size_bytes: 80170
+model_uuid: m-767a6879b62a41189bd71b6e04ab6432
+prompts: null
+run_id: 82ed753670bd4b5b9e046d4b0c16108b
+signature:
+  inputs: '[{"type": "long", "name": "SeniorCitizen", "required": true}, {"type":
+    "double", "name": "tenure", "required": true}, {"type": "long", "name": "PhoneService",
+    "required": true}, {"type": "long", "name": "MultipleLines", "required": true},
+    {"type": "long", "name": "InternetService", "required": true}, {"type": "long",
+    "name": "OnlineSecurity", "required": true}, {"type": "long", "name": "OnlineBackup",
+    "required": true}, {"type": "long", "name": "DeviceProtection", "required": true},
+    {"type": "long", "name": "TechSupport", "required": true}, {"type": "long", "name":
+    "StreamingTV", "required": true}, {"type": "long", "name": "StreamingMovies",
+    "required": true}, {"type": "double", "name": "MonthlyCharges", "required": true},
+    {"type": "double", "name": "TotalCharges", "required": true}, {"type": "long",
+    "name": "NumServices", "required": true}, {"type": "double", "name": "gender_Male",
+    "required": true}, {"type": "double", "name": "Partner_Yes", "required": true},
+    {"type": "double", "name": "Dependents_Yes", "required": true}, {"type": "double",
+    "name": "Contract_Month-to-month", "required": true}, {"type": "double", "name":
+    "Contract_One year", "required": true}, {"type": "double", "name": "Contract_Two
+    year", "required": true}, {"type": "double", "name": "PaperlessBilling_Yes", "required":
+    true}]'
+  outputs: '[{"type": "tensor", "tensor-spec": {"dtype": "int64", "shape": [-1]}}]'
+  params: null
+type_hint_from_example: false
+utc_time_created: '2026-10-18 17:40:36.271227'

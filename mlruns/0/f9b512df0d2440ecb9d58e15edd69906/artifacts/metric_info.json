@@ -1,0 +1,4 @@
+{
+  "f1_score-2___": "f1_score(y_true=y_train, y_pred=y_pred_tr_dt)",
+  "f1_score____": "f1_score(y_true=y_test, y_pred=y_pred_dt)"
+}

@@ -1,0 +1,15 @@
+artifact_path: file:d:/Machine Learning/CustomerChurn/mlruns/0/models/m-39d1b5d2c1134bff942e592eeda11cf3/artifacts
+flavors:
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.6.1
+    skops_trusted_types: null
+mlflow_version: 3.13.0
+model_id: m-39d1b5d2c1134bff942e592eeda11cf3
+model_size_bytes: 227754
+model_uuid: m-39d1b5d2c1134bff942e592eeda11cf3
+prompts: null
+run_id: dccbe170ecb34f12895604a7b8a25435
+utc_time_created: '2026-07-08 08:13:51.557910'
